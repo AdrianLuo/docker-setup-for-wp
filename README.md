@@ -119,6 +119,8 @@ docker-compose up -d
 ```
 
 ### 6. Import SQL database
+Each database container is its own entity within its sandbox. They do not share data nor logins.
+
 Manually migrate via:
 - phpmyadmin
 - wp export/import tools
@@ -145,6 +147,14 @@ ls -ld wp-content
 localhost:[your-port]
 http://localhost:8080/
 ```
+
+
+# Swapping out and testing different Wordpress, SQL and PHP versions
+1. remove the designated website container
+2. lookup and update the compose yml for the required Wordpress, SQL and PHP versions
+3. download the version images from docker hub (optional). the compose yml will also download missing images.
+4. navigate to the specific compose yml and enter the startup command
+
 
 # Troubleshooting
 
