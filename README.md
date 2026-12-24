@@ -24,7 +24,9 @@ Boiler plate for initializing WP in docker.
 ```
 wp-dev/
 ├─ wp-content/
-├─ compose.yml
+├─ .env
+├─ .gitignore
+├─ docker-compose.yml
 ├─ dump.sql (optional)
 ```
 
