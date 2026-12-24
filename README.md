@@ -1,6 +1,7 @@
 # Docker Local Dev Setup
 
 Boiler plate for initializing WP in docker.
+Package: https://github.com/AdrianLuo/docker-setup-for-wp
 
 ## Docs, References, Tutorial
 - App: https://docs.docker.com/
